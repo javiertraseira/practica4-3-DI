@@ -124,13 +124,19 @@ Podrás realizar la integración de alguna de las siguientes formas:
 - Como una nueva pantalla de bienvenida que permita acceder a la interfaz original.
 - Como una sección destacada situada en la parte superior de la interfaz original.
 
-Ambas páginas deberán mantener una identidad visual coherente.
+En ambos casos, establece los enlaces o mecanismos de navegación necesarios para que los elementos de llamada a la acción permitan acceder al contenido de la interfaz web.
+
+Si se utiliza una pantalla de bienvenida independiente, deberá existir también un mecanismo para regresar a ella.
+
+El diseño incorporado y la interfaz original deberán mantener una identidad visual coherente en cuanto a colores, tipografías, imágenes y componentes visuales.
+
 
 ### Solución
 
-Entrega:
+Incluye en la carpeta `parte3`:
 
-- El proyecto web completo, incluyendo la interfaz de la práctica 4.2 y la nueva Landing Page.
-- Los archivos HTML, CSS y recursos gráficos utilizados.
-- Los enlaces a los diseños y prototipos de Figma.
-- Una breve explicación de las modificaciones realizadas sobre el código generado.
+- El proyecto web completo, incluyendo la interfaz de la `práctica 4.2` y la nueva Hero Section.
+- Los archivos HTML y CSS.
+- Los recursos gráficos utilizados.
+- Un fichero `README.md` de documentación.
+
