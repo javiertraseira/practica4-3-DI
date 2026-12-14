@@ -1,60 +1,128 @@
-# Práctica 4.3. Diseño, prototipado y rediseño de interfaces con Figma
+# Práctica 4.3. Diseño y prototipado de interfaces con Figma
 
-En esta práctica utilizaremos Figma para diseñar interfaces gráficas, crear prototipos interactivos y mejorar interfaces previamente desarrolladas.
+En esta práctica utilizaremos Figma para diseñar interfaces gráficas, crear prototipos interactivos y generar diseños que posteriormente podamos trasladar a código HTML y CSS.
 
-Aplicaremos los conocimientos adquiridos en la práctica 4.2 sobre Flexbox y CSS Grid Layout, relacionándolos con las herramientas de distribución y diseño adaptable disponibles en Figma.
-
-Siempre que sea posible, se mantendrá la temática elegida en la práctica anterior.
+Aprovecharemos los conocimientos y la interfaz web desarrollada en la práctica 4.2 sobre Flexbox y CSS Grid Layout.
 
 ## Parte 1. Prototipo de una aplicación móvil
 
-Crea en Figma un prototipo interactivo de una aplicación móvil, preferiblemente relacionada con la temática de la interfaz web desarrollada en la práctica 4.2.
-
-Puedes ayudarte de las plantillas, UI Kits y recursos disponibles en Figma Community.
+Crea en Figma un prototipo interactivo de una aplicación móvil de temática libre, pudiendo ayudarte de las plantillas, UI Kits y plugins disponibles en Figma Community.
 
 ### Estructura y navegación
 
 - Al menos tres pantallas (frames) diferentes.
 - Navegación funcional entre pantallas mediante prototipado interactivo.
 - Posibilidad de regresar a las pantallas anteriores cuando corresponda.
-- Al menos una interacción que utilice una animación o transición.
-- Un formulario sencillo, como un formulario de inicio de sesión, registro o contacto, cuyo comportamiento se simulará mediante el prototipo.
+- Un formulario sencillo, como un formulario de inicio de sesión, registro o contacto.
 
-### Componentes visuales
+### Componentes visuales y diseño
 
-- Iconografía coherente con el diseño.
-- Al menos una imagen o ilustración en formato SVG.
+- Iconografía e imágenes, preferiblemente en formato SVG.
 - Texto estructurado mediante títulos, párrafos y etiquetas.
-- Creación de al menos dos componentes propios reutilizables, como botones, tarjetas, campos de texto o elementos de navegación.
-- Utilización de varias instancias de los componentes creados.
-- Creación de un componente con al menos tres variantes o estados visuales, como normal, pulsado y deshabilitado.
+- Creación de al menos un componente reutilizable y utilización de varias instancias.
+- Utilización de Auto Layout para distribuir algunos de los elementos de la interfaz.
+- Coherencia en los colores, tipografías y componentes visuales.
 
-### Distribución de elementos
+Puedes utilizar una guía de estilo como Material Design, las Human Interface Guidelines de Apple o definir una propia.
 
-Utiliza Auto Layout para organizar los elementos de la interfaz.
-
-Deberás utilizar, como mínimo:
-
-- Un contenedor con distribución horizontal.
-- Un contenedor con distribución vertical.
-- Propiedades de espaciado (Gap), márgenes internos (Padding) y alineación.
-- Algún elemento que adapte su tamaño mediante Hug contents o Fill container.
-
-### Guía de estilo
-
-Mantén una apariencia visual coherente en todas las pantallas:
-
-- Paleta de colores.
-- Tipografías.
-- Estilo de botones y componentes.
-- Iconografía.
-
-Puedes utilizar Material Design, las Human Interface Guidelines de Apple o definir una guía de estilo propia.
-
-Crea y reutiliza al menos dos estilos o variables de color y dos estilos tipográficos.
+Se valorará positivamente la utilización de variantes de componentes, estilos, variables y animaciones.
 
 ### Solución
 
 Adjunta el enlace al archivo de diseño y al prototipo interactivo de Figma.
 
-## Parte 2. Importación y redise
+## Parte 2. Diseño de una Landing Page
+
+Diseña en Figma una Landing Page que sirva como página de presentación y entrada a la interfaz web desarrollada en la práctica 4.2.
+
+### Importación de la interfaz anterior
+
+Utiliza el plugin **html.to.design** y su extensión para el navegador para importar a Figma la página web desarrollada en la práctica anterior.
+
+https://html.to.design/
+
+Utiliza la interfaz importada como referencia para mantener los colores, las tipografías, el logotipo y el estilo visual de tu proyecto.
+
+En caso de que no puedas importar correctamente la página, podrás utilizar una captura de pantalla como referencia.
+
+No es necesario rediseñar completamente la interfaz anterior.
+
+### Estructura de la Landing Page
+
+La nueva página deberá incluir, al menos, los siguientes elementos:
+
+- Menú de navegación superior con logotipo o nombre del sitio y enlaces de navegación.
+- Sección principal (Hero) con un título, un subtítulo descriptivo y dos botones de llamada a la acción (CTA).
+- Una imagen o ilustración relacionada con la temática.
+- Un fondo que incorpore un gradiente o elementos vectoriales decorativos.
+- Pie de página.
+
+Al menos uno de los botones deberá estar destinado a acceder a la interfaz desarrollada en la práctica 4.2.
+
+### Diseño y distribución
+
+- Mantén una guía de estilo coherente con la interfaz anterior.
+- Utiliza Auto Layout para distribuir los elementos del menú, los botones u otras secciones.
+- Utiliza los plugins que consideres convenientes para incorporar iconos, imágenes, degradados u otros recursos.
+
+### Diseño responsive
+
+Crea dos versiones de la Landing Page:
+
+| Dispositivo | Ancho de referencia |
+|---|---:|
+| Escritorio | 1440 px |
+| Móvil | 375 px |
+
+Adapta la distribución y el tamaño de los elementos a cada dispositivo.
+
+### Solución
+
+Adjunta el enlace al archivo de Figma que contenga la interfaz anterior importada y las versiones de la Landing Page.
+
+## Parte 3. Exportación e integración de la Landing Page
+
+Convierte el diseño de la Landing Page realizado en Figma a código HTML y CSS.
+
+Puedes ayudarte del plugin **Figma to Code**, de las herramientas de inspección de Figma o de otros plugins de generación de código.
+
+https://www.figma.com/community/plugin/842128343887142055
+
+### Requisitos técnicos
+
+- Utiliza HTML semántico y separa el código HTML y CSS en archivos independientes.
+- Utiliza Flexbox y/o CSS Grid Layout para distribuir los elementos.
+- Adapta la página a diferentes tamaños de pantalla.
+- Exporta desde Figma al menos un recurso gráfico e incorpóralo a la página web.
+- Revisa y adapta manualmente el código generado por las herramientas utilizadas.
+
+### Integración con la práctica 4.2
+
+Incorpora la Landing Page como nueva página de inicio del proyecto desarrollado en la práctica 4.2.
+
+Establece los enlaces necesarios para navegar desde la Landing Page hasta la interfaz anterior y regresar a la página de inicio.
+
+Ambas páginas deberán mantener una identidad visual coherente.
+
+### Solución
+
+Entrega:
+
+- El proyecto web completo, incluyendo la interfaz de la práctica 4.2 y la nueva Landing Page.
+- Los archivos HTML, CSS y recursos gráficos utilizados.
+- Los enlaces a los diseños y prototipos de Figma.
+- Una breve explicación de las modificaciones realizadas sobre el código generado.
+
+## Plugins recomendados
+
+Para realizar esta práctica puedes utilizar los siguientes plugins:
+
+- **html.to.design:** importación de páginas web a Figma.
+- **Figma to Code:** generación de código a partir de diseños.
+- **Iconify:** incorporación de iconos vectoriales.
+- **Unsplash:** incorporación de fotografías.
+- **Content Reel:** generación de contenido de ejemplo.
+- **uiGradients:** creación de degradados.
+- **Get Waves:** generación de formas vectoriales decorativas.
+
+No será necesario contratar ninguna suscripción de pago para realizar la práctica.
