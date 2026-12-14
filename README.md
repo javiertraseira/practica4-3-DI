@@ -6,9 +6,11 @@ Aplicaremos los conocimientos adquiridos en la práctica 4.2 sobre Flexbox y CSS
 
 Siempre que sea posible, se mantendrá la temática elegida en la práctica anterior.
 
-## Parte 1
+## Parte 1 Prototipo de una aplicación móvil
 
-Crea en Figma un **prototipo** de una **aplicación móvil** interactiva de temática libre que cumpla las siguientes características valiéndote de las plantillas vistas en clase:
+Crea en Figma un prototipo interactivo de una aplicación móvil, preferiblemente relacionada con la temática de la interfaz web desarrollada en la `práctica 4.2`.
+
+Puedes ayudarte de las plantillas, UI Kits y recursos disponibles en *Figma Community*.
 
 **Estructura y navegación**
 
@@ -17,86 +19,81 @@ Crea en Figma un **prototipo** de una **aplicación móvil** interactiva de tem�
 - En cada pantalla deberá existir:
     - Un botón para avanzar o acceder a otra pantalla.
     - Un botón para regresar (si aplica).
+- Un formulario sencillo, como un formulario de inicio de sesión, registro o contacto, cuyo comportamiento se simulará mediante el prototipo.
 
 **Componentes visuales**
 
-- Iconografía (Material Icons o similar).
-- 1 o 2 imágenes en formato SVG.
-- Texto estructurado (títulos, párrafos, labels).
-- Botones con estados visuales coherentes.
-- Un formulario sencillo (por ejemplo: login, registro o contacto).
+- Iconografía coherente con el diseño.
+- Al menos una imagen o ilustración en formato SVG.
+- Texto estructurado (títulos, párrafos, etiquetas).
+- Creación de al menos dos componentes propios reutilizables, como botones, tarjetas, campos de texto o elementos de navegación.
+- Creación de un componente con al menos tres variantes o estados visuales, como normal, pulsado y deshabilitado.
 
 
-**Diseño**
+**Distribución de elementos**
 
-- Al menos una pantalla deberá incluir:
-    - Una imagen de fondo o
-    - Un gradiente aplicado correctamente.
-- Uso de una guía de estilo coherente, pudiendo ser:
-    - Android (Material Design)
-    - iOS (Human Interface Guidelines)
-Guía propia bien definida (colores, tipografía, botones).
+Utiliza Auto Layout para organizar los elementos de la interfaz.
 
-**Solución**
+Deberás utilizar, como mínimo:
 
-Adjuntar enlace en Figma:
+- Un contenedor con distribución horizontal.
+- Un contenedor con distribución vertical.
+- Propiedades de espaciado (Gap), márgenes internos (Padding) y alineación.
+- Algún elemento que adapte su tamaño mediante Hug contents o Fill container.
 
-## Parte 2
+**Guía de estilo**
 
-Crea en Figma otro prototipo de **Landing Page** con al menos los siguientes elementos:
+Mantén una apariencia visual coherente en todas las pantallas:
 
-**Estructura**
+Puedes utilizar Material Design (Android), las Human Interface Guidelines de Apple (iOS) o definir una guía de estilo propia.
 
-- Menú de navegación superior con:
-    - Logo o nombre del sitio.
-    - Al menos 3 enlaces (aunque no todos naveguen).
-- Sección principal (Hero) con:
-    - Un título principal.
-    - Un subtítulo descriptivo.
-    - Dos botones de llamada a la acción.
-
-**Diseño**
-
-- Fondo con:
-    - Un gradiente bien aplicado.
-- Uso de:
-    - 1 o 2 imágenes SVG.
-    - Al menos un vector decorativo que complemente el fondo (ondas, formas, blobs, etc.).
-- Coherencia cromática y tipográfica.
-
-**Responsive (conceptual)**
-
-- Crear:
-    - Una versión de escritorio.
-    - Una versión móvil [*opcional*]
-- Ajustar tamaños y distribución de elementos entre versiones.
-
+Crea y reutiliza al menos dos estilos o variables de color y dos estilos tipográficos.
 
 **Solución**
 
-Adjuntar enlace en Figma:
+Adjunta el enlace al archivo de diseño y al prototipo interactivo de Figma.
 
-## Parte 3
+## Parte 2 Importación y rediseño de una interfaz web
 
-Convierte el ejercicio anterior del **Landing Page** a código *HTML* y *CSS* usando las propiedades ya conocidas y ayudándote del editor de Figma o sus plugins de exportación de código. 
+Recupera la interfaz web desarrollada en la práctica 4.2 e impórtala en Figma utilizando el plugin html.to.design y, si fuera necesario, su extensión para el navegador.
 
-Requisitos técnicos
+https://html.to.design/
 
-- Estructura HTML semántica:
-    - \<header>, \<nav>, \<main>, \<section>, \<footer>, etc.
-- Uso correcto de CSS:
-    - Flexbox / Grid Layout.
-    - Tipografías web (Google Fonts u otras).
-    - Gradientes CSS (linear-gradient).
-- La web deberá ser responsive:
-    - Al menos un breakpoint para móvil.
-    - Ajuste correcto del menú y los botones.
+El objetivo será mejorar el diseño original mediante las herramientas de Figma antes de modificar su código HTML y CSS.
 
 
-Navegación
+## Importación de la interfaz
 
-- El menú deberá incluir 2 enlaces funcionales que lleven a:
-    - Dos páginas HTML adicionales.
-    - Estas páginas pueden ser sencillas, pero deben mantener:
-        - Estilo visual coherente con la Landing Page.
-        - Navegación de retorno.
+- Ejecuta la página web de la práctica 4.2 desde Visual Studio Code.
+- Captura e importa la página en Figma utilizando el plugin.
+- Comprueba que los elementos importados pueden editarse.
+- Conserva una copia del diseño original y crea un duplicado sobre el que realizar las modificaciones.
+
+Si se producen problemas durante la importación, corrige manualmente los elementos necesarios. En caso de no poder utilizar el plugin, podrás reconstruir la interfaz en Figma utilizando una captura de la página original como referencia.
+
+### Diseño de la Landing Page
+
+Diseña una nueva página de inicio o mejora la existente incorporando una sección principal (Hero) que incluya:
+
+- Un título principal.
+- Un subtítulo descriptivo.
+- Una imagen o ilustración relacionada con la temática.
+- Al menos dos botones de llamada a la acción (CTA).
+- Un fondo visualmente coherente con el resto de la interfaz, pudiendo utilizar gradientes, imágenes o elementos vectoriales.
+
+Mantén o mejora también los elementos desarrollados en la práctica 4.2:
+
+- Menú de navegación superior.
+- Logotipo.
+- Colección de tarjetas.
+- Contenido complementario.
+- Pie de página.
+
+### Exportación de recursos
+
+Exporta desde Figma al menos un recurso gráfico en formato SVG e incorpóralo a la interfaz web desarrollada.
+
+
+**Solución**
+
+Adjunta el enlace al archivo de diseño y al prototipo interactivo de Figma.
