@@ -1,4 +1,4 @@
-# Práctica 4.3 Prototipos en Figma
+# Práctica 4.3 Prototipado e integración de interfaces en Figma
 
 En esta práctica utilizaremos Figma para diseñar interfaces gráficas, crear prototipos interactivos y mejorar interfaces previamente desarrolladas.
 
