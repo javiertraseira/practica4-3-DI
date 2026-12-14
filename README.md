@@ -59,9 +59,9 @@ El objetivo es importar y luego diseñar en Figma una sección de presentación 
 > ⚠️ En caso de que no puedas importar correctamente la página, podrás utilizar una captura de pantalla como referencia para realizar el diseño.
 
 
-### Diseño  de la Hero Section (Landing Page)
+### Diseño de la Hero Section (Landing Page)
 
-Diseña en Figma una sección de presentación de formato rectangular que sirva como bienvenida y punto de acceso a la interfaz web desarrollada en la `práctica 4.2`.
+Diseña en Figma una sección de presentación de formato rectangular que sirva como bienvenida y punto de acceso (Hero Section) a la interfaz de la `práctica 4.2`.
 
 El diseño deberá ser visualmente atractivo, destacar sobre el resto de la interfaz y mantener una identidad visual coherente con la temática del proyecto.
 
@@ -70,8 +70,7 @@ Deberá incluir, al menos, los siguientes elementos:
 - Un título y un breve texto de presentación.
 - Uno o varios elementos gráficos, como fotografías, ilustraciones, iconos o formas vectoriales.
 - Un fondo personalizado mediante colores, gradientes, imágenes o elementos decorativos.
-- Al menos un elemento de llamada a la acción (*Call to Action* o CTA) que permita acceder a la interfaz desarrollada en la `práctica 4.2`.
-- Algún elemento de interacción mediante las herramientas de prototipado de Figma.
+- Al menos un elemento de llamada a la acción (*Call to Action* o CTA) que permita acceder a alguna parte de la interfaz desarrollada en la `práctica 4.2`.
 
 Se podrán incorporar animaciones, transiciones, efectos visuales, componentes interactivos y otros recursos que enriquezcan el diseño.
 
@@ -96,9 +95,9 @@ Incluye también en la carpeta los recursos gráficos exportados.
 
 No te olvides asegurarte de que el profesor dispone de permisos para visualizar el proyecto en Figma.
 
-## Parte 3. Exportación e integración de la Landing Page
+## Parte 3. Exportación e integración de la Hero Section
 
-Convierte el diseño de la Landing Page realizado en Figma a código HTML y CSS.
+Convierte el diseño de la Hero Section realizado en Figma a código HTML y CSS.
 
 Puedes ayudarte del plugin **Figma to Code**, de las herramientas de inspección de Figma o de otros plugins de generación de código.
 
@@ -108,16 +107,17 @@ El objetivo no es únicamente generar código de forma automática, sino analiza
 
 ### Requisitos técnicos
 
+- Conserva HTML semántico.
 - Utiliza Flexbox y/o CSS Grid Layout para distribuir los elementos.
 - Adapta la página a diferentes tamaños de pantalla.
-- Exporta desde Figma al menos un recurso gráfico e incorpóralo a la página web.
+- Incorpora al menos el recurso gráfico en formato SVG exportado desde Figma en la parte anterior.
 - Implementa el funcionamiento de los elementos de llamada a la acción (CTA).
 - Reproduce, en la medida de lo posible, las interacciones, transiciones o efectos visuales diseñados en Figma.
 - Revisa y adapta manualmente el código generado por las herramientas utilizadas.
 
 ### Integración con la práctica 4.2
 
-Incorpora la Landing Page como nueva página de inicio del proyecto desarrollado en la `práctica 4.2`.
+Incorpora la Hero Section (Landing Page) al proyecto web desarrollado en la `práctica 4.2`.
 
 Podrás realizar la integración de alguna de las siguientes formas:
 
