@@ -1,5 +1,11 @@
 # Práctica 4.3 Prototipos en Figma
 
+En esta práctica utilizaremos Figma para diseñar interfaces gráficas, crear prototipos interactivos y mejorar interfaces previamente desarrolladas.
+
+Aplicaremos los conocimientos adquiridos en la práctica 4.2 sobre Flexbox y CSS Grid Layout, relacionándolos con las herramientas de distribución y diseño adaptable disponibles en Figma.
+
+Siempre que sea posible, se mantendrá la temática elegida en la práctica anterior.
+
 ## Parte 1
 
 Crea en Figma un **prototipo** de una **aplicación móvil** interactiva de temática libre que cumpla las siguientes características valiéndote de las plantillas vistas en clase:
