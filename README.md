@@ -1,36 +1,96 @@
-# Práctica 4.3 CSS Grid y Flexbox
+# Práctica 4.4 Prototipos en Figma
 
 ## Parte 1
 
-Resuelve y practica los ejercicios de **CSS Grid** disponibles en el recurso interactivo GridGarden: <https://cssgridgarden.com/>
+Crea en Figma un **prototipo** de una **aplicación móvil** interactiva de temática libre que cumpla las siguientes características valiéndote de las plantillas vistas en clase:
 
-Realiza capturas de pantalla que muestren el nivel máximo alcanzado.
+**Estructura y navegación**
+
+- Al menos 3 pantallas (frames) diferentes.
+- Navegación funcional entre pantallas mediante prototipado interactivo (On Click / Navigate to).
+- En cada pantalla deberá existir:
+    - Un botón para avanzar o acceder a otra pantalla.
+    - Un botón para regresar (si aplica).
+
+**Componentes visuales**
+
+- Iconografía (Material Icons o similar).
+- 1 o 2 imágenes en formato SVG.
+- Texto estructurado (títulos, párrafos, labels).
+- Botones con estados visuales coherentes.
+- Un formulario sencillo (por ejemplo: login, registro o contacto).
+
+
+**Diseño**
+
+- Al menos una pantalla deberá incluir:
+    - Una imagen de fondo o
+    - Un gradiente aplicado correctamente.
+- Uso de una guía de estilo coherente, pudiendo ser:
+    - Android (Material Design)
+    - iOS (Human Interface Guidelines)
+Guía propia bien definida (colores, tipografía, botones).
+
+**Solución**
+
+Adjuntar enlace en Figma:
 
 ## Parte 2
 
-Crea una página web que incluya:
+Crea en Figma otro prototipo de **Landing Page** con al menos los siguientes elementos:
 
-- Una **galería** de al menos 6 imágenes. 
-- Puedes elegir la técnica que prefieras: **Flexbox** o **Grid Layout**.
-- El **código CSS** necesario para adaptarse correctamente a, como mínimo, 3 tamaños de dispositivo (por ejemplo: móvil, tablet y escritorio).
-- Uso de varias propiedades vistas en clase relacionadas con **Flexbox** (como *align, justify, order, flex-wrap*, etc.) o uso de **Grid Layout** definiendo zonas y disposición de elementos.
+**Estructura**
 
-![](media/galeria_flex.png)
+- Menú de navegación superior con:
+    - Logo o nombre del sitio.
+    - Al menos 3 enlaces (aunque no todos naveguen).
+- Sección principal (Hero) con:
+    - Un título principal.
+    - Un subtítulo descriptivo.
+    - Dos botones de llamada a la acción.
 
-![](media/0c877362ad434d2d580ee39324a3d510.png)
+**Diseño**
+
+- Fondo con:
+    - Un gradiente bien aplicado.
+- Uso de:
+    - 1 o 2 imágenes SVG.
+    - Al menos un vector decorativo que complemente el fondo (ondas, formas, blobs, etc.).
+- Coherencia cromática y tipográfica.
+
+**Responsive (conceptual)**
+
+- Crear:
+    - Una versión de escritorio.
+    - Una versión móvil [*opcional*]
+- Ajustar tamaños y distribución de elementos entre versiones.
+
+
+**Solución**
+
+Adjuntar enlace en Figma:
 
 ## Parte 3
 
-Crea un diseño similar al mostrado en la imagen utilizando las etiquetas semánticas *header*, *content*, *sidebar* y *footer*: 
+Convierte el ejercicio anterior del **Landing Page** a código *HTML* y *CSS* usando las propiedades ya conocidas y ayudándote del editor de Figma o sus plugins de exportación de código. 
 
-![](media/1568e0b29abc743a6293b8ee426db807.png)
+Requisitos técnicos
 
-a. Adapta el diseño anterior utilizando **CSS Grid**, de forma que la distribución final coincida con la estructura mostrada en la imagen de referencia con los 4 elementos ordenados.
+- Estructura HTML semántica:
+    - \<header>, \<nav>, \<main>, \<section>, \<footer>, etc.
+- Uso correcto de CSS:
+    - Flexbox / Grid Layout.
+    - Tipografías web (Google Fonts u otras).
+    - Gradientes CSS (linear-gradient).
+- La web deberá ser responsive:
+    - Al menos un breakpoint para móvil.
+    - Ajuste correcto del menú y los botones.
 
 
-![](media/dc2f8055f5eb83c8f8998cbc6ecca0b3.png)
+Navegación
 
-b. Haz que el diseño sea totalmente **responsive**. Cuando el ancho de la pantalla sea **inferior a 660px**, toda la maquetación deberá reorganizarse para mostrarse en una sola columna.
-
-![](media/6b51b484628367916f932f0385196c25.png)
-
+- El menú deberá incluir 2 enlaces funcionales que lleven a:
+    - Dos páginas HTML adicionales.
+    - Estas páginas pueden ser sencillas, pero deben mantener:
+        - Estilo visual coherente con la Landing Page.
+        - Navegación de retorno.
